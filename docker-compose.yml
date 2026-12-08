@@ -1,0 +1,15 @@
+services:
+  aegisflow:
+    build: .
+    container_name: aegisflow-platform
+    ports:
+      - "8090:8090"
+    environment:
+      - ENVIRONMENT=production
+      - SECRET_KEY=${AEGISFLOW_SECRET_KEY:-change-me-in-production}
+    volumes:
+      - aegisflow_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  aegisflow_data:

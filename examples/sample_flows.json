@@ -1,0 +1,26 @@
+[
+  {
+    "src_ip": "10.20.10.15",
+    "dst_ip": "10.20.30.50",
+    "src_port": 51234,
+    "dst_port": 5432,
+    "protocol": "TCP",
+    "application": "postgresql",
+    "bytes_count": 48200,
+    "packets_count": 42,
+    "start_time": "2026-12-08T10:00:00Z",
+    "end_time": "2026-12-08T10:00:04Z"
+  },
+  {
+    "src_ip": "2001:db8:10::15",
+    "dst_ip": "2001:db8:30::50",
+    "src_port": 55000,
+    "dst_port": 443,
+    "protocol": "TCP",
+    "application": "https",
+    "bytes_count": 92000,
+    "packets_count": 76,
+    "start_time": "2026-12-08T10:05:00Z",
+    "end_time": "2026-12-08T10:05:06Z"
+  }
+]

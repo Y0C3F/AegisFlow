@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="afGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 4L54 14V31C54 45.5 44.5 55.5 32 60C19.5 55.5 10 45.5 10 31V14L32 4Z" stroke="url(#afGrad)" stroke-width="2.5" fill="#0b1220"/>
+  <path d="M18 26H42L36 20" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M46 36H22L28 42" stroke="#8b5cf6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="18" cy="26" r="3" fill="#38bdf8"/>
+  <circle cx="46" cy="36" r="3" fill="#8b5cf6"/>
+</svg>
