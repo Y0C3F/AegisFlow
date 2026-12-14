@@ -12,6 +12,22 @@ Built on a single shared analysis engine, AegisFlow unifies **PingPlotter-style 
 
 ---
 
+## Project Context & Why It Exists
+
+Network engineers and SOC teams often rely on separate tools for traceroute diagnostics, LAN discovery, NetFlow/PCAP analysis, 3D topology visualization, and firewall rule auditing. **AegisFlow** bridges that gap by combining live host diagnostics with multi-protocol flow analytics in a single FastAPI + Three.js/Cytoscape.js platform—providing explainable anomaly detection and review-only firewall rule recommendations (`Generic`, `Palo Alto PAN-OS`, `Fortinet FortiGate`, `Cisco ASA/IOS`).
+
+---
+
+## Screenshots
+
+### 1. Overview — Traffic Analytics, Flow KPIs & Protocol Distribution
+![AegisFlow Overview Dashboard](docs/screenshots/aegisflow-overview.png)
+
+### 2. Interactive 2D/3D Network Topology (`Cytoscape.js` & `Three.js`)
+![AegisFlow Network Topology](docs/screenshots/aegisflow-topology.png)
+
+---
+
 ## Key Capabilities
 
 | Module | Capabilities |
